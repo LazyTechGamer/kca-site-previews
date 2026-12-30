@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>CONCEPT PREVIEW — Imani Hair Salon | Kaiser Cyber Advisory LLC</title>
+  <style>
+    :root {
+      --bg: #FCF8F5;
+      --surface: #FFFFFF;
+      --ink: #2A1E1B;
+      --muted: #6E5852;
+      --accent: #9C4A3B;
+      --accent-dark: #7E3A2D;
+      --badge-bg: #F6E5E0;
+      --badge-ink: #7B3427;
+      --border: #EBDED9;
+      --radius: 12px;
+      --font-head: Georgia,'Times New Roman',serif;
+      --font-body: 'Segoe UI',system-ui,sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .concept-ribbon {
+      background: #111827;
+      color: #F9FAFB;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      text-align: center;
+      font-weight: 600;
+      border-bottom: 2px solid var(--accent);
+    }
+    .concept-ribbon a { color: #93C5FD; text-decoration: none; margin-left: 10px; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+    header.site-nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .brand {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-cta {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 9px 16px;
+      border-radius: var(--radius);
+      font-size: 0.9rem;
+    }
+    .nav-cta:hover { background: var(--accent-dark); }
+    .hero {
+      background: linear-gradient(135deg,#241715 0%,#4D2A23 65%,#8B4335 100%);
+      color: #FFFBF8;
+      padding: 72px 0 64px;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: var(--font-head);
+      font-size: clamp(2rem, 4.4vw, 3.2rem);
+      line-height: 1.12;
+      margin: 0 0 18px;
+      max-width: 18ch;
+    }
+    .hero p.lead {
+      font-size: 1.08rem;
+      max-width: 56ch;
+      opacity: 0.92;
+      margin: 0 0 28px;
+    }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: var(--radius);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform .15s ease, background .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; border: 2px solid var(--accent); }
+    .btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+    .btn-ghost { background: transparent; color: #FFFBF8; border: 2px solid rgba(255,255,255,0.5); }
+    .stats-strip {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0;
+    }
+    .stat {
+      padding: 24px 20px;
+      border-right: 1px solid var(--border);
+      text-align: center;
+    }
+    .stat:last-child { border-right: none; }
+    .stat-val { font-family: var(--font-head); font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+    .stat-lbl { font-size: 0.88rem; color: var(--muted); margin-top: 2px; }
+    section { padding: 56px 0; }
+    .sec-head { margin-bottom: 30px; }
+    .sec-badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: var(--font-head);
+      font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+    .sec-head p { margin: 0; color: var(--muted); max-width: 60ch; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .card-num {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .card h3 { font-family: var(--font-head); margin: 0 0 8px; font-size: 1.18rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.94rem;
+    }
+    .hours-row:last-child { border-bottom: none; }
+    .mock-form label { display: block; font-size: 0.85rem; font-weight: 600; margin: 10px 0 4px; }
+    .mock-form input, .mock-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font: inherit;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .mock-form button {
+      margin-top: 14px;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: not-allowed;
+      opacity: 0.92;
+    }
+    .form-disclaimer { font-size: 0.78rem; color: var(--muted); margin-top: 8px; }
+    .audit-box {
+      background: var(--surface);
+      border-left: 4px solid var(--accent);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+    }
+    .audit-box h3 { margin: 0 0 8px; font-size: 1rem; }
+    .audit-box ul { margin: 0; padding-left: 20px; color: var(--muted); font-size: 0.92rem; }
+    .audit-box li { margin-bottom: 5px; }
+    footer {
+      background: #0F172A;
+      color: #CBD5E1;
+      padding: 32px 0;
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+    footer strong { color: #F8FAFC; }
+    footer .foot-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    @media (max-width: 680px) {
+      .hero { padding: 48px 0 44px; }
+      .stat { border-right: none; border-bottom: 1px solid var(--border); padding: 16px; }
+      .stat:last-child { border-bottom: none; }
+      .nav-links { width: 100%; justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-ribbon">
+    CONCEPT REDESIGN PREVIEW · NOT AFFILIATED WITH OR ENDORSED BY IMANI HAIR SALON · PREPARED BY KAISER CYBER ADVISORY LLC
+    <a href="../index.html">← All 10 Wave 1 Concepts</a>
+  </div>
+
+  <header class="site-nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#">Imani Hair Salon</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#why">What Changed</a>
+        <a href="#contact">Hours &amp; Contact</a>
+        <a class="nav-cta" href="tel:+14439282813">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Owings Mills Blvd · Private Suite 201</span>
+        <h1>Luxury Microlinks, Extensions &amp; Healthy Natural Hair Care</h1>
+        <p class="lead">Personalized healthy-hair styling—from seamless microlinks and extensions to natural hair twists and relaxers—with clear policy and booking steps.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="tel:+14439282813">Call (443) 928-2813</a>
+          <a class="btn btn-ghost" href="#services">See Hair Services</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-strip">
+      <div class="wrap stats-grid">
+        
+        <div class="stat">
+          <div class="stat-val">Suite 201</div>
+          <div class="stat-lbl">11299 Owings Mills Blvd</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat-val">Free Consult</div>
+          <div class="stat-lbl">Video By Appointment</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat-val">24–48 hr</div>
+          <div class="stat-lbl">New Client Response</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-badge">Barber / Salon</span>
+          <h2>Core Services</h2>
+          <p>Structured cleanly for fast reading on mobile phones—using verified facts from public listings only.</p>
+        </div>
+        <div class="grid-2">
+          
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3>Microlinks &amp; Extensions</h3>
+          <p>Seamless, natural-looking length and volume installed with healthy-hair tension care.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3>Natural Hair &amp; Twists</h3>
+          <p>Moisture-focused protective styling, twists, and maintenance plans tailored to your texture.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3>Relaxers &amp; Wave Curls</h3>
+          <p>Classic smooth finishes and polished styling executed in a calm private suite.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">04</div>
+          <h3>Video Consultations</h3>
+          <p>Complimentary pre-appointment video consultations to review goals, timing, and upkeep.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" style="padding-top:0;">
+      <div class="wrap">
+        <div class="audit-box">
+          <h3>Why Kaiser Cyber Advisory Built This Concept (Public-Site Audit Notes)</h3>
+          <ul>
+            <li>Heavy 160 KB HTML homepage slows mobile rendering</li>
+<li>Repeated consultation/phone banners clutter the above-the-fold experience</li>
+<li>Booking link &amp; salon policies compete for attention in top navigation</li>
+          </ul>
+          <p style="margin:10px 0 0;font-size:0.86rem;color:var(--muted);">
+            <strong>Design direction:</strong> Editorial Warm Terracotta · Zero third-party bloat · Mobile-first · LocalBusiness schema &amp; HTTPS ready · No scraped photos, reviews, or logos copied.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding-top:0;">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-badge">Visit or Reach Out</span>
+          <h2>Hours, Location &amp; Quick Inquiry</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Business Details</h3>
+            <p style="margin-bottom:12px;"><strong>Address:</strong> 11299 Owings Mills Blvd, Ste 104, Rm 201, Owings Mills, MD 21117<br>
+            <strong>Phone:</strong> <a href="tel:+14439282813" style="color:var(--accent);font-weight:700;text-decoration:none;">(443) 928-2813</a><br>
+            <strong>Public Email:</strong> imanihairstyles2016@gmail.com</p>
+            <h3 style="margin-top:18px;font-size:1rem;">Hours</h3>
+            <div class="hours-row"><span>Consultations</span><strong>Free video consultation by appointment</strong></div>
+<div class="hours-row"><span>New Inquiry Reply</span><strong>24 – 48 hrs typical response window</strong></div>
+            <p class="form-disclaimer" style="margin-top:14px;">Primary CTA button connects directly to your existing SmartScheduling booking page once approved — cleaner mobile flow, zero new software.</p>
+          </div>
+          <div class="card mock-form">
+            <h3>Sample Quick Request Form</h3>
+            <form onsubmit="return false;">
+              <label for="f-name">Your Name</label>
+              <input id="f-name" type="text" placeholder="Jane Doe" disabled>
+              <label for="f-phone">Phone or Email</label>
+              <input id="f-phone" type="text" placeholder="(410) 555-0199" disabled>
+              <label for="f-msg">How can we help?</label>
+              <textarea id="f-msg" rows="3" placeholder="Tell us what you need and preferred timing..." disabled></textarea>
+              <button type="button" disabled>Preview Only — Inactive Form</button>
+              <p class="form-disclaimer">This form is intentionally disabled on the concept preview. In a live launch, requests go directly to the business's approved inbox.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <div>
+        <strong>Concept Redesign Preview Only</strong> — Not the official site of Imani Hair Salon.<br>
+        All business facts sourced from public web pages (https://www.imanihairsalon.com/). No customer reviews, third-party photos, or trademarked logos were copied.
+      </div>
+      <div>
+        Prepared by <strong>Kaiser Cyber Advisory LLC</strong><br>
+        <span style="opacity:0.75;">noindex / nofollow preview · $500 setup + $99/mo optional maintenance</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
